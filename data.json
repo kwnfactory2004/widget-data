@@ -1,13 +1,8 @@
 {
-  "date": "2026-11-28",
-  "dateLabel": "11月28日（土）",
-  "updated": "2026-11-28 08:55 JST",
-  "events": [
-    { "title": "バイト", "start": "09:00", "end": "16:00" }
-  ],
-  "mailSummary": [
-    "Amazon：ハーバリウム受け取り準備完了、11/29までにPUDOロッカーで受け取り",
-    "1Password：2週間無料トライアル開始、12/11から月額¥800"
-  ],
-  "mailChecked": 33
+  "date": "2026-11-29",
+  "dateLabel": "11月29日（日）",
+  "updated": "2026-11-29 08:57 JST",
+  "events": [],
+  "mailSummary": [],
+  "mailChecked": 76
 }
