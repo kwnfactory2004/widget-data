@@ -1,8 +1,16 @@
 {
-  "date": "2026-11-30",
-  "dateLabel": "11月30日（月）",
-  "updated": "2026-11-30 08:57 JST",
-  "events": [],
-  "mailSummary": ["Google Oneのお試し価格、12月6日に終了（次回¥725/月）"],
-  "mailChecked": 120
+  "date": "2026-12-01",
+  "dateLabel": "12月1日（火）",
+  "updated": "2026-12-01 08:54 JST",
+  "events": [
+    { "title": "補習4時間", "start": "13:00", "end": "16:00" },
+    { "title": "バイト", "start": "17:00", "end": "19:00" }
+  ],
+  "mailSummary": [
+    "Netflix、1月1日から月額¥890→¥990に値上げ",
+    "Netflix 12月分¥890をau PAYで決済",
+    "Claude Pro ¥3,000を11/30に決済、次回更新は12/31",
+    "B子メンバーシップ、12/4に更新（¥390+税）"
+  ],
+  "mailChecked": 22
 }
