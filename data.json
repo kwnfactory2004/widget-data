@@ -1,16 +1,12 @@
 {
-  "date": "2026-12-01",
-  "dateLabel": "12月1日（火）",
-  "updated": "2026-12-01 08:54 JST",
+  "date": "2026-12-02",
+  "dateLabel": "12月2日（水）",
+  "updated": "2026-12-02 08:43 JST",
   "events": [
-    { "title": "補習4時間", "start": "13:00", "end": "16:00" },
     { "title": "バイト", "start": "17:00", "end": "19:00" }
   ],
   "mailSummary": [
-    "Netflix、1月1日から月額¥890→¥990に値上げ",
-    "Netflix 12月分¥890をau PAYで決済",
-    "Claude Pro ¥3,000を11/30に決済、次回更新は12/31",
-    "B子メンバーシップ、12/4に更新（¥390+税）"
+    "Lovely Sim Racing Pro Member、12月2日に更新（€3.00）"
   ],
-  "mailChecked": 22
+  "mailChecked": 16
 }
