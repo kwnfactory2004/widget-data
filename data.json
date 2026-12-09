@@ -1,12 +1,16 @@
 {
-  "date": "2026-12-09",
-  "dateLabel": "12月9日（水）",
-  "updated": "2026-12-09 08:44 JST",
-  "events": [],
-  "mailSummary": [
-    "Apple ¥540（au PAY）",
-    "Amazon エアバルブ配達中（12/8到着予定）",
-    "Amazon 受け取り準備完了（12/10まで・PUDOロッカー前橋）"
-  ],
-  "mailChecked": 11
+  "updated": "2026-12-09 12:17 JST",
+  "updatedLabel": "12:17",
+  "muse": {
+    "weeklyPercent": 6,
+    "weeklyResetLabel": "12/16 7:15"
+  },
+  "claude": {
+    "fiveHourPercent": 32,
+    "fiveHourResetLabel": "今日14:00",
+    "weeklyPercent": 56,
+    "weeklyResetLabel": "12/10 18:00",
+    "fetchedLabel": "12:15",
+    "stale": false
+  }
 }
