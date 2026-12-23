@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-23 04:08 JST",
-  "updatedLabel": "04:08",
+  "updated": "2026-12-23 11:08 JST",
+  "updatedLabel": "11:08",
   "muse": {
-    "weeklyPercent": 93,
-    "weeklyResetLabel": "今日7:15"
+    "weeklyPercent": 3,
+    "weeklyResetLabel": "12/30 8:07"
   },
   "claude": {
-    "fiveHourPercent": 2,
-    "fiveHourResetLabel": "今日8:00",
-    "weeklyPercent": 31,
+    "fiveHourPercent": 44,
+    "fiveHourResetLabel": "今日13:50",
+    "weeklyPercent": 38,
     "weeklyResetLabel": "明日18:00",
-    "fetchedLabel": "04:08",
+    "fetchedLabel": "11:08",
     "stale": false
   }
 }
