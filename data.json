@@ -1,16 +1,16 @@
 {
-    "claude": {
-        "fetchedLabel": "06:07",
-        "fiveHourPercent": 2,
-        "fiveHourResetLabel": "今日10:00",
-        "stale": false,
-        "weeklyPercent": 44,
-        "weeklyResetLabel": "今日18:00"
-    },
-    "muse": {
-        "weeklyPercent": 11,
-        "weeklyResetLabel": "12/30 8:07"
-    },
-    "updated": "2026-12-24 06:07 JST",
-    "updatedLabel": "06:07"
+  "updated": "2026-12-24 07:07 JST",
+  "updatedLabel": "07:07",
+  "muse": {
+    "weeklyPercent": 11,
+    "weeklyResetLabel": "12/30 8:07"
+  },
+  "claude": {
+    "fiveHourPercent": 2,
+    "fiveHourResetLabel": "今日10:00",
+    "weeklyPercent": 44,
+    "weeklyResetLabel": "今日18:00",
+    "fetchedLabel": "07:07",
+    "stale": false
+  }
 }
